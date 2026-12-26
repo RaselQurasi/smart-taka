@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Smart Taka — bilingual offline personal finance manager.">
+  <title>Smart Taka</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Smart Taka home">
+        <span class="brand-mark">৳</span>
+        <span><strong>Smart Taka</strong><small data-i18n="privateDevice">Your money. Your device.</small></span>
+      </a>
+      <nav class="side-nav" id="sideNav" aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="privacy-mini"><span class="privacy-dot"></span><span data-i18n="offlinePrivate">Offline & private</span></div>
+        <button class="profile-button" id="settingsShortcut" type="button">
+          <span class="avatar">ST</span><span class="profile-copy"><b data-i18n="personalSpace">Personal space</b><small data-i18n="noAccountNeeded">No account needed</small></span><span class="more-dots">•••</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuButton" aria-label="Open menu">☰</button>
+        <div class="page-heading"><h1 id="pageTitle">ড্যাশবোর্ড</h1><p id="pageSubtitle">আপনার সম্পূর্ণ আর্থিক চিত্র এক নজরে</p></div>
+        <div class="top-actions">
+          <button class="top-chip language-chip" id="languageToggle" type="button" aria-label="Change language">বাংলা <span>⌄</span></button>
+          <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">☾</button>
+          <button class="top-add" id="topAddButton" type="button"><span>＋</span><span data-i18n="addEntry">Add entry</span></button>
+        </div>
+      </header>
+
+      <div class="content-wrap" id="content" tabindex="-1"></div>
+      <nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation"></nav>
+    </main>
+  </div>
+
+  <dialog id="appDialog" class="app-dialog">
+    <div class="dialog-head"><div><p class="eyebrow" id="dialogEyebrow">SMART TAKA</p><h2 id="dialogTitle">Add entry</h2></div><button class="icon-button" id="dialogClose" type="button" aria-label="Close">✕</button></div>
+    <form id="dialogForm" method="dialog"><div id="dialogBody" class="dialog-body"></div><div class="dialog-actions" id="dialogActions"></div></form>
+  </dialog>
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>

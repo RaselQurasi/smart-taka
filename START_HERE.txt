@@ -1,0 +1,13 @@
+SMART TAKA V1.1
+
+1) Open index.html from an HTTPS host or run the project as a local web server.
+2) No registration or login is required. Data is stored locally on this device/browser.
+3) The + Add entry button opens a menu for income, expense, loans, bills, accounts, transfers, goals and budgets.
+4) In Transactions, use Edit beside the amount to change an income/expense record.
+5) Changing the app language also changes the number format by default: বাংলা uses Bangla digits; English uses English digits.
+6) Back up your records regularly from Settings.
+
+ANDROID APK USING YOUR PHONE:
+See ANDROID_BUILD_FROM_PHONE.md. The included GitHub Actions workflow builds a debug APK in the cloud, so Android Studio/computer is not needed. Android still requires you to confirm APK installation.
+
+The provided build is a personal-use debug APK workflow, not a Play Store release.

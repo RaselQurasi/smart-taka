@@ -1,0 +1,6 @@
+{
+  "appId": "com.smarttaka.app",
+  "appName": "Smart Taka",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
