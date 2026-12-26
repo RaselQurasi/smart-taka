@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Get source code
+      - name: Checkout source
         uses: actions/checkout@v4
 
       - name: Setup Node.js
@@ -29,7 +29,9 @@ jobs:
         run: |
           mkdir -p www
           cp index.html app.js styles.css www/
+          cp manifest.webmanifest sw.js www/
           cp -r assets www/assets
+
           npm init -y
           npm install @capacitor/core @capacitor/android
           npm install --save-dev @capacitor/cli
@@ -45,7 +47,7 @@ jobs:
           npx cap add android
           npx cap sync android
 
-      - name: Build APK
+      - name: Build Android APK
         run: |
           cd android
           chmod +x gradlew
